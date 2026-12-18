@@ -12,12 +12,12 @@
     "last_dispatch": "2026-12-18T22:29:13Z"
   },
   "lp-monitor": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-18T18:46:47Z",
-    "total_runs": 2191,
+    "last_status": "failed",
+    "last_failed": "2026-12-18T22:30:06Z",
+    "total_runs": 2192,
     "total_successes": 68,
-    "total_failures": 2123,
-    "consecutive_failures": 2016,
+    "total_failures": 2124,
+    "consecutive_failures": 2017,
     "success_rate": 0.03,
     "last_error": "nset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0",
     "last_dispatch": "2026-12-18T22:29:13Z",
